@@ -1,0 +1,7 @@
+# No external third-party packages are required.
+# This project uses only Python's built-in standard library modules:
+# - tkinter (GUI)
+# - csv (CSV file export)
+# - os (file path handling)
+#
+# Recommended Python version: Python 3.8 or higher
